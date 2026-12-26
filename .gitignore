@@ -1,0 +1,6 @@
+# Source photos stay on this computer
+/image.jpg
+/portrait.png
+/rider.png
+.cutouts/
+node_modules/
