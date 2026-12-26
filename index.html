@@ -53,7 +53,7 @@ body { background: var(--bg); color: var(--ink); overflow-x: hidden; font-family
 @keyframes slideR { from { transform: translateX(-50%) } to { transform: translateX(0) } }
 
 /* Figure */
-.figure { position: absolute; left: 50%; bottom: 0; z-index: 2; height: min(94svh, 147vw); aspect-ratio: 1054/1552; transform: translateX(-50%); pointer-events: none; }
+.figure { position: absolute; left: 50%; bottom: 0; z-index: 2; height: min(94svh, 127vw); aspect-ratio: 1728/2194; transform: translateX(-50%); pointer-events: none; }
 .figure img, .figure canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center bottom; display: block; }
 .figure img { opacity: 0; }
 .figure canvas { opacity: 0; transition: opacity .8s ease; }
@@ -75,7 +75,7 @@ body { background: var(--bg); color: var(--ink); overflow-x: hidden; font-family
   .brand-mark { width: 30px; height: 30px; border-radius: 8px; }
   .hero { cursor: auto; }
   .marquees { transform: translateY(-62%); }
-  .figure { height: auto; width: min(112.2vw, 64svh); transform: translateX(-47.86%); }
+  .figure { height: auto; width: min(103vw, 74svh); }
   .tag { display: none; }
   .hint { left: 50%; transform: translateX(-50%); bottom: 18px; background: rgba(255,255,255,.75); padding: 8px 12px; border-radius: 999px; color: var(--ink); white-space: nowrap; }
 }
@@ -103,7 +103,7 @@ body { background: var(--bg); color: var(--ink); overflow-x: hidden; font-family
     <div class="row solid"><span>Ride Steady Stay Bolder</span><span>Ride Steady Stay Bolder</span><span>Ride Steady Stay Bolder</span><span>Ride Steady Stay Bolder</span></div>
   </div>
   <div class="figure" id="figure">
-    <img id="front" alt="Portrait with short dark hair and a blue long-sleeve top" src="assets/front.webp">
+    <img id="front" alt="Portrait with dark curly hair and a white racing suit, arms crossed" src="assets/front.webp">
     <canvas id="reveal" aria-hidden="true"></canvas>
   </div>
   <p class="hint"><i></i><span id="hintText">Move your cursor to suit up</span></p>

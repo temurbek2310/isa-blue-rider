@@ -1,6 +1,7 @@
 # Source photos stay on this computer
 /image.jpg
-/portrait.png
-/rider.png
+/assets/source/
 .cutouts/
 node_modules/
+/better.jpg
+/wback.jpg
