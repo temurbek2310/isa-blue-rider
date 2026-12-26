@@ -69,6 +69,7 @@ Then open `index.html` in a modern browser. Nothing needs to be installed.
 isa-blue-rider/
 ├── index.html              Main page: markup, styles and script
 ├── assets/
+│   ├── favicon.svg         Browser tab icon
 │   ├── front.webp          Portrait layer
 │   └── back.webp           Rider layer
 ├── docs/                   README previews
@@ -118,6 +119,7 @@ The original source images are not included in this repository. The position set
 The site is static and works on any static host. Upload these files, keeping the folder structure:
 
 - `index.html`
+- `assets/favicon.svg`
 - `assets/front.webp`
 - `assets/back.webp`
 
